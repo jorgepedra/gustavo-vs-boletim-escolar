@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_6vt65"]
+
+[resource]
+script = ExtResource("1_6vt65")
+id = "be_erro500"
+display_name = "Erro 500"
+description = "Uma falha no servidor cai bem onde você está. Saia do círculo vermelho."
+damage = 16.0
+knockback = Vector2(300, -240)
+hitstun = 0.4
+blockstun = 0.25
+startup_time = 0.46
+active_time = 0.0
+recovery_time = 0.62
+uses_special_state = true
+effect = "ground_aoe"
+effect_params = {
+"color": Color(0.9372549, 0.26666668, 0.26666668, 1),
+"delay": 0.58,
+"radius": 88.0
+}
+trigger_time = 0.46
+anim_style = "cast"
+cooldown = 5.0
+sfx = "cast"

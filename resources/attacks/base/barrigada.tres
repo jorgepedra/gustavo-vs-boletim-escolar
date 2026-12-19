@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_wgqp1"]
+
+[resource]
+script = ExtResource("1_wgqp1")
+id = "barrigada"
+display_name = "Barrigada"
+description = "Normal + Pesado juntos: avanço rápido que agarra o inimigo e o arremessa até o limite da arena. Dano alto, impossível de bloquear e de cancelar."
+damage = 24.0
+knockback = Vector2(300, -280)
+hitstun = 0.45
+blockstun = 0.2
+startup_time = 0.14
+active_time = 0.34
+recovery_time = 0.38
+blockable = false
+uninterruptible = true
+uses_special_state = true
+hitbox_offset = Vector2(94, -104)
+hitbox_size = Vector2(116, 108)
+advance_speed = 1150.0
+advance_start = 0.14
+advance_end = 0.48
+effect = "barrigada"
+effect_params = {
+"wall_knockback": Vector2(210, -330)
+}
+anim_style = "belly"
+cutscene_text = "BARRIGADA! O Gustavo avança sem parar e arremessa o inimigo até a parede da arena."
+sfx = "dash"

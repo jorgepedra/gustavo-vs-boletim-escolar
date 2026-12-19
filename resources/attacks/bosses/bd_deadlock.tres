@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_lbf3j"]
+
+[resource]
+script = ExtResource("1_lbf3j")
+id = "bd_deadlock"
+display_name = "Deadlock"
+description = "Um golpe impossível de bloquear. Saia do alcance ou pule."
+damage = 16.0
+knockback = Vector2(380, -200)
+hitstun = 0.45
+blockstun = 0.25
+knockdown = true
+knockdown_time = 1.1
+startup_time = 0.44
+active_time = 0.12
+recovery_time = 0.52
+blockable = false
+uses_special_state = true
+hitbox_offset = Vector2(108, -100)
+hitbox_size = Vector2(138, 88)
+anim_style = "heavy"
+cooldown = 6.5
+sfx = "slam"

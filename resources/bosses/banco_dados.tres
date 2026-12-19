@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="BossData" format=3]
+
+[ext_resource type="Script" path="res://resources/boss_data.gd" id="1_kkpwn"]
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="2_jicpe"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/bd_query.tres" id="3_5viob"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/bd_deadlock.tres" id="4_j7021"]
+
+[resource]
+script = ExtResource("1_kkpwn")
+id = "banco_dados"
+display_name = "Banco de Dados"
+subject_name = "Banco de Dados"
+description = "Consultas pesadas e travas que parecem não ter fim. Cuidado com o Deadlock."
+intro_text = "SELECT * FROM aluno WHERE aprovado = true; resultado: nenhuma linha."
+texture_path = "res://assets/sprites/bosses/banco_dados.svg"
+arena_scene_path = "res://scenes/arenas/arena_banco_dados.tscn"
+arena_bg_path = "res://assets/backgrounds/arena_banco_dados.svg"
+arena_fg_path = "res://assets/backgrounds/arena_banco_dados_fg.svg"
+theme_color = Color(0.078431375, 0.72156864, 0.6509804, 1)
+emblem_text = "BD"
+max_health = 82.0
+move_speed = 205.0
+attack_range = 128.0
+ai_level = 5
+special_attacks = Array[ExtResource("2_jicpe")]([ExtResource("3_5viob"), ExtResource("4_j7021")])
+coin_reward = 230

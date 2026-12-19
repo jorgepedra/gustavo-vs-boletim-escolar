@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_jhk5o"]
+
+[resource]
+script = ExtResource("1_jhk5o")
+id = "multi_prova"
+display_name = "Prova Surpresa"
+description = "Cinco projéteis em leque. Uma prova surpresa de todas as matérias."
+damage = 7.0
+knockback = Vector2(220, -80)
+hitstun = 0.24
+blockstun = 0.16
+startup_time = 0.38
+active_time = 0.0
+recovery_time = 0.8
+uses_special_state = true
+projectile_count = 5
+projectile_interval = 0.1
+projectile_speed = 620.0
+projectile_style = "multi"
+projectile_size = 19.0
+projectile_spread = 36.0
+anim_style = "cast"
+cooldown = 6.4
+sfx = "cast"

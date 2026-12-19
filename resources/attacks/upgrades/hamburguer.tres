@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_3y1ed"]
+
+[resource]
+script = ExtResource("1_3y1ed")
+id = "hamburguer"
+display_name = "Hambúrguer"
+description = "Devora um hambúrguer e fica invulnerável por 10 segundos."
+damage = 0.0
+knockback = Vector2(0, 0)
+startup_time = 0.2
+active_time = 0.0
+recovery_time = 0.55
+uses_special_state = true
+effect = "hamburguer"
+effect_params = {
+"duration": 10.0
+}
+trigger_time = 0.2
+anim_style = "summon"
+cutscene_text = "HORA DO LANCHE! Imune a dano por 10 segundos."
+sfx = "buff"

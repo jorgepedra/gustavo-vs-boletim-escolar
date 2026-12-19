@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_4a46u"]
+
+[resource]
+script = ExtResource("1_4a46u")
+id = "suor_laser"
+display_name = "Suor Laser"
+description = "Dois tiros de suor em sequência. Recarga de 10 s."
+damage = 7.0
+knockback = Vector2(160, -40)
+hitstun = 0.22
+blockstun = 0.15
+startup_time = 0.16
+active_time = 0.0
+recovery_time = 0.56
+uses_special_state = true
+projectile_count = 2
+projectile_speed = 1000.0
+projectile_style = "sweat"
+projectile_size = 16.0
+effect = "sweat_shots"
+anim_style = "sweat"
+cutscene_text = "SUOR LASER! Dois tiros de suor em alta velocidade."
+sfx = "cast"

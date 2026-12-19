@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_ruorb"]
+
+[resource]
+script = ExtResource("1_ruorb")
+id = "rasteira"
+display_name = "Rasteira"
+description = "Normal + agachado: derruba o oponente e abre espaço."
+damage = 9.0
+knockback = Vector2(230, -270)
+hitstun = 0.4
+blockstun = 0.2
+knockdown = true
+block_damage_ratio = 0.2
+startup_time = 0.18
+recovery_time = 0.38
+hitbox_offset = Vector2(100, -42)
+hitbox_size = Vector2(142, 52)
+anim_style = "sweep"

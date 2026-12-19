@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="BossData" format=3]
+
+[ext_resource type="Script" path="res://resources/boss_data.gd" id="1_l2see"]
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="2_g8pwu"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/mob_notificacao.tres" id="3_f0q14"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/mob_tela.tres" id="4_s7fhc"]
+
+[resource]
+script = ExtResource("1_l2see")
+id = "mobile"
+display_name = "Mobile"
+subject_name = "Mobile"
+description = "Rápido, responsivo e cheio de notificações. A tela pode trincar."
+intro_text = "Nova notificação: você foi notificado demais."
+texture_path = "res://assets/sprites/bosses/mobile.svg"
+arena_scene_path = "res://scenes/arenas/arena_mobile.tscn"
+arena_bg_path = "res://assets/backgrounds/arena_mobile.svg"
+arena_fg_path = "res://assets/backgrounds/arena_mobile_fg.svg"
+theme_color = Color(0.023529412, 0.7137255, 0.83137256, 1)
+emblem_text = "MOB"
+max_health = 106.0
+move_speed = 240.0
+attack_range = 126.0
+ai_level = 9
+special_attacks = Array[ExtResource("2_g8pwu")]([ExtResource("3_f0q14"), ExtResource("4_s7fhc")])
+coin_reward = 310

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_nfq2w"]
+
+[resource]
+script = ExtResource("1_nfq2w")
+id = "ia_alucinacao"
+display_name = "Alucinação"
+description = "Teleporta para as suas costas e ataca com uma investida."
+damage = 15.0
+knockback = Vector2(380, -210)
+hitstun = 0.4
+blockstun = 0.25
+knockdown = true
+knockdown_time = 1.05
+startup_time = 0.24
+active_time = 0.14
+recovery_time = 0.44
+uses_special_state = true
+hitbox_offset = Vector2(80, -105)
+hitbox_size = Vector2(108, 82)
+advance_speed = 900.0
+advance_start = 0.24
+advance_end = 0.38
+effect = "teleport"
+effect_params = {
+"behind": true
+}
+anim_style = "dash"
+cooldown = 5.8

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_61g4o"]
+
+[resource]
+script = ExtResource("1_61g4o")
+id = "multi_grupo"
+display_name = "Trabalho em Grupo"
+description = "Uma onda de choque gigante que cobra a participação de todos."
+damage = 13.0
+knockback = Vector2(460, -200)
+hitstun = 0.38
+blockstun = 0.24
+startup_time = 0.5
+active_time = 0.0
+recovery_time = 0.62
+uses_special_state = true
+effect = "shockwave"
+effect_params = {
+"color": Color(0.95686275, 0.44705883, 0.7137255, 1),
+"delay": 0.32,
+"radius": 245.0
+}
+trigger_time = 0.5
+anim_style = "cast"
+cooldown = 6.8
+sfx = "cast"

@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_g1hda"]
+
+[resource]
+script = ExtResource("1_g1hda")
+id = "fe_popup"
+display_name = "Pop-up Infinito"
+description = "Três pop-ups em leque. Feche todos ou bloqueie."
+damage = 8.0
+knockback = Vector2(220, -70)
+hitstun = 0.24
+blockstun = 0.16
+startup_time = 0.34
+active_time = 0.0
+recovery_time = 0.7
+uses_special_state = true
+projectile_count = 3
+projectile_style = "css"
+projectile_size = 21.0
+projectile_spread = 24.0
+anim_style = "cast"
+cooldown = 5.4
+sfx = "cast"

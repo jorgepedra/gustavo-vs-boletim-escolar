@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_nk5tv"]
+
+[resource]
+script = ExtResource("1_nk5tv")
+id = "git_merge"
+display_name = "Merge Conflict"
+description = "Dois projéteis em direções próximas. Resolva o conflito rápido."
+damage = 9.0
+hitstun = 0.28
+startup_time = 0.32
+active_time = 0.0
+recovery_time = 0.64
+uses_special_state = true
+projectile_count = 2
+projectile_interval = 0.16
+projectile_speed = 700.0
+projectile_style = "git"
+projectile_size = 23.0
+projectile_spread = 16.0
+anim_style = "cast"
+cooldown = 4.8
+sfx = "cast"

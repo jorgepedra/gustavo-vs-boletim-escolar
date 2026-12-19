@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Build do executável (gerado com export_presets.cfg)
+build/
+
+# Pastas locais do ambiente
+.freebuff/
+.cloud-attachments/

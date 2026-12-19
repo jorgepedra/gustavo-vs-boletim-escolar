@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_w1yxr"]
+
+[resource]
+script = ExtResource("1_w1yxr")
+id = "port_verbo"
+display_name = "Verbo Irregular"
+description = "Um projétil imprevisível que conjuga o seu nocaute."
+knockback = Vector2(280, -80)
+blockstun = 0.2
+startup_time = 0.36
+active_time = 0.0
+recovery_time = 0.52
+uses_special_state = true
+projectile_count = 1
+projectile_speed = 600.0
+projectile_style = "word"
+projectile_size = 29.0
+anim_style = "cast"
+cooldown = 4.8
+sfx = "cast"

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="BossData" format=3]
+
+[ext_resource type="Script" path="res://resources/boss_data.gd" id="1_6drd3"]
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="2_oxipi"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/be_erro500.tres" id="3_r08j0"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/be_requisicao.tres" id="4_bwg2r"]
+
+[resource]
+script = ExtResource("1_6drd3")
+id = "backend"
+display_name = "Back-End"
+subject_name = "Back-End"
+description = "O servidor cai, a requisição se perde e o erro 500 cai na sua cabeça."
+intro_text = "Erro 500: o seu pedido de aprovação não pôde ser processado."
+texture_path = "res://assets/sprites/bosses/backend.svg"
+arena_scene_path = "res://scenes/arenas/arena_backend.tscn"
+arena_bg_path = "res://assets/backgrounds/arena_backend.svg"
+arena_fg_path = "res://assets/backgrounds/arena_backend_fg.svg"
+theme_color = Color(0.23137255, 0.50980395, 0.9647059, 1)
+emblem_text = "BE"
+max_health = 94.0
+move_speed = 215.0
+attack_range = 126.0
+ai_level = 7
+special_attacks = Array[ExtResource("2_oxipi")]([ExtResource("3_r08j0"), ExtResource("4_bwg2r")])
+coin_reward = 270

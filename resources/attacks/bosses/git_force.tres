@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_nlqkn"]
+
+[resource]
+script = ExtResource("1_nlqkn")
+id = "git_force"
+display_name = "Git Push --Force"
+description = "Uma investida que sobrescreve tudo no caminho."
+damage = 14.0
+knockback = Vector2(470, -190)
+hitstun = 0.42
+blockstun = 0.25
+knockdown = true
+knockdown_time = 1.05
+startup_time = 0.34
+active_time = 0.3
+recovery_time = 0.5
+uses_special_state = true
+hitbox_offset = Vector2(50, -100)
+hitbox_size = Vector2(102, 102)
+advance_speed = 980.0
+advance_start = 0.34
+advance_end = 0.64
+anim_style = "dash"
+cooldown = 5.0
+sfx = "dash"

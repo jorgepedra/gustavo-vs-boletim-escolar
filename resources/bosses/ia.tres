@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="BossData" format=3]
+
+[ext_resource type="Script" path="res://resources/boss_data.gd" id="1_2wu76"]
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="2_uqtfc"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/ia_prompt.tres" id="3_om8fn"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/ia_alucinacao.tres" id="4_3ic0g"]
+
+[resource]
+script = ExtResource("1_2wu76")
+id = "ia"
+display_name = "I.A"
+subject_name = "I.A"
+description = "Uma inteligência que aprendeu todos os seus movimentos. E que adora uma alucinação."
+intro_text = "Processando resposta... resultado: derrota do aluno."
+texture_path = "res://assets/sprites/bosses/ia.svg"
+arena_scene_path = "res://scenes/arenas/arena_ia.tscn"
+arena_bg_path = "res://assets/backgrounds/arena_ia.svg"
+arena_fg_path = "res://assets/backgrounds/arena_ia_fg.svg"
+theme_color = Color(0.65882355, 0.33333334, 0.96862745, 1)
+emblem_text = "IA"
+max_health = 70.0
+attack_range = 130.0
+ai_level = 3
+special_attacks = Array[ExtResource("2_uqtfc")]([ExtResource("3_om8fn"), ExtResource("4_3ic0g")])
+coin_reward = 190

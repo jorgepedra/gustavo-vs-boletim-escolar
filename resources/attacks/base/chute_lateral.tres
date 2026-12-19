@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_4xuui"]
+
+[resource]
+script = ExtResource("1_4xuui")
+id = "chute_lateral"
+display_name = "Chute lateral"
+description = "Pesado + agachado: dano médio e alcance maior."
+knockback = Vector2(360, -110)
+hitstun = 0.32
+startup_time = 0.16
+active_time = 0.09
+recovery_time = 0.27
+hitbox_offset = Vector2(128, -106)
+hitbox_size = Vector2(152, 66)
+anim_style = "side"

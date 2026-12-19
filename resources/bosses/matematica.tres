@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="BossData" format=3]
+
+[ext_resource type="Script" path="res://resources/boss_data.gd" id="1_1d63j"]
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="2_g2t6m"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/math_equacao.tres" id="3_ao21u"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/math_regra_tres.tres" id="4_qsjis"]
+
+[resource]
+script = ExtResource("1_1d63j")
+id = "matematica"
+display_name = "Matemática"
+subject_name = "Matemática"
+description = "A rainha das ciências cobra resultado. Errar uma conta aqui custa caro."
+intro_text = "Some seus esforços... ou seja dividido por zero!"
+texture_path = "res://assets/sprites/bosses/matematica.svg"
+arena_scene_path = "res://scenes/arenas/arena_matematica.tscn"
+arena_bg_path = "res://assets/backgrounds/arena_matematica.svg"
+arena_fg_path = "res://assets/backgrounds/arena_matematica_fg.svg"
+theme_color = Color(0.9607843, 0.61960787, 0.043137256, 1)
+emblem_text = "MAT"
+max_health = 58.0
+move_speed = 210.0
+attack_range = 122.0
+special_attacks = Array[ExtResource("2_g2t6m")]([ExtResource("3_ao21u"), ExtResource("4_qsjis")])

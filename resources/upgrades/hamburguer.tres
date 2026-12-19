@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3]
+
+[ext_resource type="Resource" path="res://resources/attacks/upgrades/hamburguer.tres" id="1_hlcdc"]
+[ext_resource type="Script" path="res://resources/upgrade_data.gd" id="2_0j5j7"]
+
+[resource]
+script = ExtResource("2_0j5j7")
+id = "hamburguer"
+display_name = "Hambúrguer"
+description = "Substitui a Barrigada. Ao usar, o Gustavo come um hambúrguer e fica invulnerável por 10 s. Recarga de 15 s (equilíbrio)."
+slot = "special"
+price = 280
+cooldown = 15.0
+icon_text = "HB"
+base_attack_name = "Barrigada"
+base_input_hint = "Normal + Pesado"
+cutscene_text = "HORA DO LANCHE!
+Invulnerável por 10 segundos."
+attack = ExtResource("1_hlcdc")

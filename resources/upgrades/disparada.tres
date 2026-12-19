@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3]
+
+[ext_resource type="Resource" path="res://resources/attacks/upgrades/disparada.tres" id="1_elnp1"]
+[ext_resource type="Script" path="res://resources/upgrade_data.gd" id="2_vsgk3"]
+
+[resource]
+script = ExtResource("2_vsgk3")
+id = "disparada"
+display_name = "Disparada"
+description = "Substitui o Chute lateral. O Gustavo rola para a frente e atropela quem estiver no caminho, derrubando o alvo. Recarga de 30 s."
+slot = "crouch_heavy"
+price = 320
+cooldown = 30.0
+color = Color(1, 0.5411765, 0.23921569, 1)
+icon_text = "DP"
+base_attack_name = "Chute lateral"
+base_input_hint = "Pesado + agachado"
+cutscene_text = "DISPARADA!
+Role e atropele tudo. Recarga: 30 s."
+attack = ExtResource("1_elnp1")

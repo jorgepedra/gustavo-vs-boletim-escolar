@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3]
+
+[ext_resource type="Resource" path="res://resources/attacks/upgrades/pombo_medico.tres" id="1_yxc5v"]
+[ext_resource type="Script" path="res://resources/upgrade_data.gd" id="2_2l4bh"]
+
+[resource]
+script = ExtResource("2_2l4bh")
+id = "pombo_medico"
+display_name = "Pombo Médico"
+description = "Substitui a Rasteira. Um pombo de terno branco de médico acompanha o Gustavo e cura 35 de vida aos poucos, durante 10 s. Recarga de 30 s."
+slot = "crouch_light"
+price = 260
+cooldown = 30.0
+color = Color(0.49411765, 0.96862745, 0.6901961, 1)
+icon_text = "PM"
+base_attack_name = "Rasteira"
+base_input_hint = "Normal + agachado"
+cutscene_text = "POMBO MÉDICO!
+Cura gradual por 10 s. Recarga: 30 s."
+attack = ExtResource("1_yxc5v")

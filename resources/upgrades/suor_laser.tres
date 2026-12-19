@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3]
+
+[ext_resource type="Resource" path="res://resources/attacks/upgrades/suor_laser.tres" id="1_u37y1"]
+[ext_resource type="Script" path="res://resources/upgrade_data.gd" id="2_d1mtn"]
+
+[resource]
+script = ExtResource("2_d1mtn")
+id = "suor_laser"
+display_name = "Suor Laser"
+description = "Substitui o Chute frontal. Dispara dois tiros de suor (projéteis) que atravessam a arena. Recarga de 10 s."
+slot = "heavy"
+price = 240
+color = Color(0.37254903, 0.84313726, 1, 1)
+icon_text = "SL"
+base_attack_name = "Chute frontal"
+base_input_hint = "Pesado"
+cutscene_text = "SUOR LASER!
+Dois tiros de suor. Recarga: 10 s."
+attack = ExtResource("1_u37y1")

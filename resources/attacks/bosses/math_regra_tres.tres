@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_72oc6"]
+
+[resource]
+script = ExtResource("1_72oc6")
+id = "math_regra_tres"
+display_name = "Regra de Três"
+description = "Três projéteis em leque para dividir a sua atenção."
+damage = 7.0
+knockback = Vector2(220, -70)
+hitstun = 0.24
+blockstun = 0.16
+startup_time = 0.46
+active_time = 0.0
+recovery_time = 0.66
+uses_special_state = true
+projectile_count = 3
+projectile_interval = 0.14
+projectile_style = "math"
+projectile_size = 19.0
+projectile_spread = 18.0
+anim_style = "cast"
+cooldown = 6.0
+sfx = "cast"

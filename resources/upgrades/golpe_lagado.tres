@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="UpgradeData" format=3]
+
+[ext_resource type="Resource" path="res://resources/attacks/upgrades/golpe_lagado.tres" id="1_h5nyc"]
+[ext_resource type="Script" path="res://resources/upgrade_data.gd" id="2_axls1"]
+
+[resource]
+script = ExtResource("2_axls1")
+id = "golpe_lagado"
+display_name = "Golpe Lagado"
+description = "Substitui o Normal. O Gustavo fica parado por 2 s. Durante esse tempo, cada ataque ou combo pressionado entra numa fila e é executado em sequência ao final, ignorando recargas. O Gustavo leva dano, mas não pode cancelar. Recarga de 1 min."
+slot = "light"
+price = 360
+cooldown = 60.0
+color = Color(0.654902, 0.54509807, 0.98039216, 1)
+icon_text = "GL"
+base_attack_name = "Jab e Direto"
+base_input_hint = "Normal"
+cutscene_text = "GOLPE LAGADO!
+Digite os comandos. Eles saem em 2 s. Recarga: 1 min."
+attack = ExtResource("1_h5nyc")

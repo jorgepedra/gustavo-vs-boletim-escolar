@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="BossData" format=3]
+
+[ext_resource type="Script" path="res://resources/boss_data.gd" id="1_8gsai"]
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="2_liev0"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/port_crase.tres" id="3_7q6n1"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/port_verbo.tres" id="4_dmgwf"]
+
+[resource]
+script = ExtResource("1_8gsai")
+id = "portugues"
+display_name = "Português"
+subject_name = "Português"
+description = "Palavras certeiras e uma crase proibida. Cuide da concordância e da vida."
+intro_text = "A vírgula é facultativa. O seu nocaute, não."
+texture_path = "res://assets/sprites/bosses/portugues.svg"
+arena_scene_path = "res://scenes/arenas/arena_portugues.tscn"
+arena_bg_path = "res://assets/backgrounds/arena_portugues.svg"
+arena_fg_path = "res://assets/backgrounds/arena_portugues_fg.svg"
+theme_color = Color(0.9372549, 0.26666668, 0.26666668, 1)
+emblem_text = "PORT"
+max_health = 64.0
+move_speed = 215.0
+attack_range = 128.0
+ai_level = 2
+special_attacks = Array[ExtResource("2_liev0")]([ExtResource("3_7q6n1"), ExtResource("4_dmgwf")])
+coin_reward = 170

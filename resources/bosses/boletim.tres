@@ -1,0 +1,45 @@
+[gd_resource type="Resource" script_class="BossData" format=3]
+
+[ext_resource type="Script" path="res://resources/boss_data.gd" id="1_xfidc"]
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="2_7evsr"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/math_equacao.tres" id="3_iae1c"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/math_regra_tres.tres" id="4_kpbxu"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/port_crase.tres" id="5_vkoac"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/port_verbo.tres" id="6_7f2bx"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/ia_prompt.tres" id="7_hck4t"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/ia_alucinacao.tres" id="8_eeq6k"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/edf_apito.tres" id="9_mvy28"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/edf_flexao.tres" id="10_jakc0"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/bd_query.tres" id="11_0pd6p"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/bd_deadlock.tres" id="12_48rn7"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/fe_marreta.tres" id="13_hmdwj"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/fe_popup.tres" id="14_h48qg"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/be_erro500.tres" id="15_2ou70"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/be_requisicao.tres" id="16_vhvls"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/git_force.tres" id="17_sr2nm"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/git_merge.tres" id="18_d10p7"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/mob_notificacao.tres" id="19_xsqc0"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/mob_tela.tres" id="20_x3nu8"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/multi_prova.tres" id="21_1jvo5"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/multi_grupo.tres" id="22_wbx8u"]
+
+[resource]
+script = ExtResource("1_xfidc")
+id = "boletim"
+display_name = "Boletim Escolar"
+subject_name = "Boletim Escolar"
+description = "O relatório final que decide tudo. Absorveu as dez matérias e agora usa todos os golpes contra você."
+intro_text = "Dez matérias. Um único boletim. A aprovação depende desta luta."
+texture_path = "res://assets/sprites/bosses/boletim.svg"
+arena_scene_path = "res://scenes/arenas/arena_boletim.tscn"
+arena_bg_path = "res://assets/backgrounds/arena_boletim.svg"
+arena_fg_path = "res://assets/backgrounds/arena_boletim_fg.svg"
+theme_color = Color(0.88235295, 0.11372549, 0.28235295, 1)
+emblem_text = "BOL"
+max_health = 132.0
+move_speed = 245.0
+attack_range = 135.0
+ai_level = 11
+special_attacks = Array[ExtResource("2_7evsr")]([ExtResource("3_iae1c"), ExtResource("4_kpbxu"), ExtResource("5_vkoac"), ExtResource("6_7f2bx"), ExtResource("7_hck4t"), ExtResource("8_eeq6k"), ExtResource("9_mvy28"), ExtResource("10_jakc0"), ExtResource("11_0pd6p"), ExtResource("12_48rn7"), ExtResource("13_hmdwj"), ExtResource("14_h48qg"), ExtResource("15_2ou70"), ExtResource("16_vhvls"), ExtResource("17_sr2nm"), ExtResource("18_d10p7"), ExtResource("19_xsqc0"), ExtResource("20_x3nu8"), ExtResource("21_1jvo5"), ExtResource("22_wbx8u")])
+coin_reward = 500
+is_final_boss = true

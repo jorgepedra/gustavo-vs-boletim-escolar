@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="BossData" format=3]
+
+[ext_resource type="Script" path="res://resources/boss_data.gd" id="1_6n851"]
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="2_xwm6l"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/fe_marreta.tres" id="3_wxy84"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/fe_popup.tres" id="4_twr2y"]
+
+[resource]
+script = ExtResource("1_6n851")
+id = "frontend"
+display_name = "Front-End"
+subject_name = "Front-End"
+description = "Tudo precisa ficar bonito e alinhado. Menos o seu rosto depois da marreta."
+intro_text = "Pop-ups infinitos. Centralize a defesa ou quebre."
+texture_path = "res://assets/sprites/bosses/frontend.svg"
+arena_scene_path = "res://scenes/arenas/arena_frontend.tscn"
+arena_bg_path = "res://assets/backgrounds/arena_frontend.svg"
+arena_fg_path = "res://assets/backgrounds/arena_frontend_fg.svg"
+theme_color = Color(0.9254902, 0.28235295, 0.6, 1)
+emblem_text = "FE"
+max_health = 88.0
+move_speed = 225.0
+attack_range = 130.0
+ai_level = 6
+special_attacks = Array[ExtResource("2_xwm6l")]([ExtResource("3_wxy84"), ExtResource("4_twr2y")])
+coin_reward = 250

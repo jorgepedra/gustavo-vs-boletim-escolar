@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_t2r2b"]
+
+[resource]
+script = ExtResource("1_t2r2b")
+id = "bd_query"
+display_name = "Query Pesada"
+description = "Um projétil lento, grande e doloroso. Não tente passar por cima."
+damage = 15.0
+knockback = Vector2(360, -150)
+hitstun = 0.4
+blockstun = 0.25
+startup_time = 0.52
+active_time = 0.0
+recovery_time = 0.58
+uses_special_state = true
+projectile_count = 1
+projectile_speed = 380.0
+projectile_style = "db"
+projectile_size = 35.0
+anim_style = "cast"
+cooldown = 5.2
+sfx = "cast"

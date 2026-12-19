@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_fm2iw"]
+
+[resource]
+script = ExtResource("1_fm2iw")
+id = "edf_apito"
+display_name = "Apito Ensurdecedor"
+description = "Uma onda de choque ao redor do professor. Afaste-se quando ouvir o apito."
+knockback = Vector2(420, -170)
+hitstun = 0.34
+blockstun = 0.2
+startup_time = 0.42
+active_time = 0.0
+recovery_time = 0.58
+uses_special_state = true
+effect = "shockwave"
+effect_params = {
+"color": Color(0.13333334, 0.827451, 0.93333334, 1),
+"delay": 0.3,
+"radius": 210.0
+}
+trigger_time = 0.42
+anim_style = "cast"
+cooldown = 5.4
+sfx = "cast"

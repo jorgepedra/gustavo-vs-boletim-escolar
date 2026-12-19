@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_ppl7b"]
+
+[resource]
+script = ExtResource("1_ppl7b")
+id = "mob_notificacao"
+display_name = "Notificação Fantasma"
+description = "Uma rajada de três notificações rápidas."
+damage = 6.0
+knockback = Vector2(180, -60)
+hitstun = 0.2
+blockstun = 0.14
+startup_time = 0.26
+active_time = 0.0
+recovery_time = 0.64
+uses_special_state = true
+projectile_count = 3
+projectile_interval = 0.11
+projectile_speed = 760.0
+projectile_style = "mobile"
+projectile_size = 18.0
+projectile_spread = 20.0
+anim_style = "cast"
+cooldown = 4.4
+sfx = "cast"

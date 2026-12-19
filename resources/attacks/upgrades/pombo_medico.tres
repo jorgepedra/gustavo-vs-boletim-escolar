@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_yjspa"]
+
+[resource]
+script = ExtResource("1_yjspa")
+id = "pombo_medico"
+display_name = "Pombo Médico"
+description = "Um pombo de terno branco de médico cura o Gustavo aos poucos por 10 s. Recarga de 30 s."
+damage = 0.0
+knockback = Vector2(0, 0)
+startup_time = 0.2
+active_time = 0.0
+recovery_time = 0.55
+uses_special_state = true
+effect = "pombo"
+effect_params = {
+"duration": 10.0,
+"heal_per_second": 3.5
+}
+trigger_time = 0.2
+anim_style = "summon"
+cutscene_text = "POMBO MÉDICO! Cura gradual de 35 de vida em 10 segundos."
+sfx = "heal"

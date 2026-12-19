@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_ssnui"]
+
+[resource]
+script = ExtResource("1_ssnui")
+id = "golpe_lagado"
+display_name = "Golpe Lagado"
+description = "Fica parado por 2 s enquanto você digita ataques e combos. Depois, tudo é executado em sequência, ignorando recargas e restrições. Recarga de 1 min."
+damage = 0.0
+knockback = Vector2(0, 0)
+startup_time = 0.0
+active_time = 0.0
+recovery_time = 2.0
+uninterruptible = true
+uses_special_state = true
+effect = "lag"
+anim_style = "lag"
+cutscene_text = "GOLPE LAGADO! Digite seus ataques durante 2 segundos. Eles serão executados em sequência."
+sfx = "special"

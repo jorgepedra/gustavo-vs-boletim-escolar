@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_gxyn3"]
+
+[resource]
+script = ExtResource("1_gxyn3")
+id = "be_requisicao"
+display_name = "Requisição Perdida"
+description = "Um pacote de dados perdido que viaja em linha reta."
+damage = 12.0
+knockback = Vector2(300, -100)
+hitstun = 0.34
+blockstun = 0.22
+startup_time = 0.4
+active_time = 0.0
+recovery_time = 0.52
+uses_special_state = true
+projectile_count = 1
+projectile_speed = 500.0
+projectile_style = "api"
+projectile_size = 27.0
+anim_style = "cast"
+cooldown = 4.4
+sfx = "cast"

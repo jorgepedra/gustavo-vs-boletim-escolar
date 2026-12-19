@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_hm8gs"]
+
+[resource]
+script = ExtResource("1_hm8gs")
+id = "port_crase"
+display_name = "Crase Proibida"
+description = "Golpe longo e derrubador. A crase é proibida, mas o dano é permitido."
+damage = 14.0
+knockback = Vector2(430, -170)
+hitstun = 0.4
+blockstun = 0.24
+knockdown = true
+knockdown_time = 1.0
+startup_time = 0.3
+active_time = 0.12
+recovery_time = 0.42
+uses_special_state = true
+hitbox_offset = Vector2(130, -100)
+hitbox_size = Vector2(172, 76)
+anim_style = "heavy"
+cooldown = 4.0

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="BossData" format=3]
+
+[ext_resource type="Script" path="res://resources/boss_data.gd" id="1_xromy"]
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="2_e1ilc"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/git_force.tres" id="3_hq78x"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/git_merge.tres" id="4_66p0n"]
+
+[resource]
+script = ExtResource("1_xromy")
+id = "versionamento"
+display_name = "Versionamento de Código"
+subject_name = "Versionamento de Código"
+description = "Um push forçado muda tudo de lugar. Resolva o merge antes que ele resolva você."
+intro_text = "git push --force origin aprovacao. Histórico reescrito, futuro incerto."
+texture_path = "res://assets/sprites/bosses/versionamento.svg"
+arena_scene_path = "res://scenes/arenas/arena_versionamento.tscn"
+arena_bg_path = "res://assets/backgrounds/arena_versionamento.svg"
+arena_fg_path = "res://assets/backgrounds/arena_versionamento_fg.svg"
+theme_color = Color(0.9764706, 0.4509804, 0.08627451, 1)
+emblem_text = "GIT"
+max_health = 100.0
+move_speed = 235.0
+attack_range = 130.0
+ai_level = 8
+special_attacks = Array[ExtResource("2_e1ilc")]([ExtResource("3_hq78x"), ExtResource("4_66p0n")])
+coin_reward = 290

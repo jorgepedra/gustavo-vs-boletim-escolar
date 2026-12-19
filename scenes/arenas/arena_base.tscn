@@ -1,0 +1,61 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/arena.gd" id="1_arena"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/arena_matematica.svg" id="2_bg"]
+[ext_resource type="Texture2D" path="res://assets/backgrounds/arena_matematica_fg.svg" id="3_fg"]
+
+[sub_resource type="RectangleShape2D" id="FloorShape"]
+size = Vector2(1600, 120)
+
+[node name="ArenaBase" type="Node2D"]
+script = ExtResource("1_arena")
+boss_id = "matematica"
+left_bound = 90.0
+right_bound = 1190.0
+floor_y = 560.0
+
+[node name="ParallaxBackground" type="ParallaxBackground" parent="."]
+
+[node name="FarLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.18, 0.04)
+
+[node name="Background" type="Sprite2D" parent="ParallaxBackground/FarLayer"]
+position = Vector2(-160, 0)
+texture = ExtResource("2_bg")
+centered = false
+
+[node name="NearLayer" type="ParallaxLayer" parent="ParallaxBackground"]
+motion_scale = Vector2(0.42, 0.08)
+
+[node name="Foreground" type="Sprite2D" parent="ParallaxBackground/NearLayer"]
+position = Vector2(-160, 0)
+texture = ExtResource("3_fg")
+centered = false
+
+[node name="Floor" type="StaticBody2D" parent="."]
+position = Vector2(640, 620)
+collision_layer = 1
+collision_mask = 0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor"]
+shape = SubResource("FloorShape")
+
+[node name="LeftBound" type="Marker2D" parent="."]
+position = Vector2(90, 560)
+
+[node name="RightBound" type="Marker2D" parent="."]
+position = Vector2(1190, 560)
+
+[node name="SpawnPlayer" type="Marker2D" parent="."]
+position = Vector2(350, 560)
+
+[node name="SpawnBoss" type="Marker2D" parent="."]
+position = Vector2(930, 560)
+
+[node name="Projectiles" type="Node2D" parent="."]
+
+[node name="Effects" type="Node2D" parent="."]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(640, 360)
+enabled = true

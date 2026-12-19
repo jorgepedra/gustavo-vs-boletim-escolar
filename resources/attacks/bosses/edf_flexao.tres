@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_7et4f"]
+
+[resource]
+script = ExtResource("1_7et4f")
+id = "edf_flexao"
+display_name = "Flexão Explosiva"
+description = "Uma flexão que vira uma investida derrubadora."
+damage = 14.0
+knockback = Vector2(420, -190)
+hitstun = 0.4
+blockstun = 0.24
+knockdown = true
+knockdown_time = 1.05
+startup_time = 0.32
+active_time = 0.28
+recovery_time = 0.48
+uses_special_state = true
+hitbox_offset = Vector2(36, -76)
+hitbox_size = Vector2(122, 112)
+advance_speed = 820.0
+advance_start = 0.32
+advance_end = 0.6
+anim_style = "roll"
+cooldown = 5.0
+sfx = "dash"

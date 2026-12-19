@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_sie1w"]
+
+[resource]
+script = ExtResource("1_sie1w")
+id = "disparada"
+display_name = "Disparada"
+description = "Rola pela arena atropelando quem estiver no caminho. Recarga de 30 s."
+damage = 15.0
+knockback = Vector2(430, -190)
+hitstun = 0.45
+blockstun = 0.25
+knockdown = true
+knockdown_time = 1.0
+block_damage_ratio = 0.2
+active_time = 0.5
+recovery_time = 0.28
+uninterruptible = true
+uses_special_state = true
+hitbox_offset = Vector2(42, -78)
+hitbox_size = Vector2(110, 112)
+advance_speed = 760.0
+advance_start = 0.12
+advance_end = 0.62
+anim_style = "roll"
+cutscene_text = "DISPARADA! Ninguém fica de pé no caminho."
+sfx = "dash"

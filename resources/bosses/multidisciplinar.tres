@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="BossData" format=3]
+
+[ext_resource type="Script" path="res://resources/boss_data.gd" id="1_52bgx"]
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="2_q80sp"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/multi_prova.tres" id="3_3qdgr"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/multi_grupo.tres" id="4_f1ofk"]
+
+[resource]
+script = ExtResource("1_52bgx")
+id = "multidisciplinar"
+display_name = "Multidisciplinar"
+subject_name = "Multidisciplinar"
+description = "Todas as matérias em uma só prova. E você não estudou para o trabalho em grupo."
+intro_text = "Prova surpresa! Cinco questões em leque e um trabalho em grupo."
+texture_path = "res://assets/sprites/bosses/multidisciplinar.svg"
+arena_scene_path = "res://scenes/arenas/arena_multidisciplinar.tscn"
+arena_bg_path = "res://assets/backgrounds/arena_multidisciplinar.svg"
+arena_fg_path = "res://assets/backgrounds/arena_multidisciplinar_fg.svg"
+theme_color = Color(0.91764706, 0.7019608, 0.03137255, 1)
+emblem_text = "MULTI"
+max_health = 114.0
+move_speed = 225.0
+attack_range = 132.0
+ai_level = 10
+special_attacks = Array[ExtResource("2_q80sp")]([ExtResource("3_3qdgr"), ExtResource("4_f1ofk")])
+coin_reward = 330

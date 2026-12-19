@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/characters/fighter_base.tscn" id="1_base"]
+[ext_resource type="Script" path="res://scripts/gustavo.gd" id="2_script"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gustavo.svg" id="3_texture"]
+
+[node name="Gustavo" instance=ExtResource("1_base")]
+script = ExtResource("2_script")
+team = "player"
+fighter_name = "Gustavo"
+sprite_texture = ExtResource("3_texture")
+max_health = 100.0
+total_lives = 1
+move_speed = 335.0
+jump_velocity = 860.0

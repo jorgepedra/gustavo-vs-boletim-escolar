@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_qu0q3"]
+
+[resource]
+script = ExtResource("1_qu0q3")
+id = "math_equacao"
+display_name = "Equação Letal"
+description = "Dispara uma equação que resolve o seu dano."
+damage = 9.0
+knockback = Vector2(260, -90)
+blockstun = 0.2
+startup_time = 0.38
+active_time = 0.0
+recovery_time = 0.48
+uses_special_state = true
+projectile_count = 1
+projectile_speed = 520.0
+projectile_style = "math"
+projectile_size = 25.0
+anim_style = "cast"
+cooldown = 4.2
+sfx = "cast"

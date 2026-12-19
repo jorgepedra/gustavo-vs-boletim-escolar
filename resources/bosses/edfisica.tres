@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="BossData" format=3]
+
+[ext_resource type="Script" path="res://resources/boss_data.gd" id="1_847ks"]
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="2_4lim1"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/edf_apito.tres" id="3_q2f6k"]
+[ext_resource type="Resource" path="res://resources/attacks/bosses/edf_flexao.tres" id="4_l66j0"]
+
+[resource]
+script = ExtResource("1_847ks")
+id = "edfisica"
+display_name = "Educação Física"
+subject_name = "Educação Física"
+description = "Aqui não tem cadeira. Só apito, flexão e muito fôlego."
+intro_text = "Aquecimento? O aquecimento era a prova anterior."
+texture_path = "res://assets/sprites/bosses/edfisica.svg"
+arena_scene_path = "res://scenes/arenas/arena_edfisica.tscn"
+arena_bg_path = "res://assets/backgrounds/arena_edfisica.svg"
+arena_fg_path = "res://assets/backgrounds/arena_edfisica_fg.svg"
+theme_color = Color(0.13333334, 0.77254903, 0.36862746, 1)
+emblem_text = "ED.F"
+max_health = 76.0
+move_speed = 230.0
+ai_level = 4
+special_attacks = Array[ExtResource("2_4lim1")]([ExtResource("3_q2f6k"), ExtResource("4_l66j0")])
+coin_reward = 210

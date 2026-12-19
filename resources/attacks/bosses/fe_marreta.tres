@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="AttackData" format=3]
+
+[ext_resource type="Script" path="res://resources/attack_data.gd" id="1_mq8g3"]
+
+[resource]
+script = ExtResource("1_mq8g3")
+id = "fe_marreta"
+display_name = "Marreta de CSS"
+description = "Um golpe pesado de marreta, com direito a queda."
+damage = 16.0
+knockback = Vector2(380, -230)
+hitstun = 0.42
+blockstun = 0.25
+knockdown = true
+knockdown_time = 1.1
+startup_time = 0.34
+active_time = 0.12
+recovery_time = 0.5
+uses_special_state = true
+hitbox_offset = Vector2(112, -100)
+hitbox_size = Vector2(138, 94)
+anim_style = "heavy"
+cooldown = 4.2
+sfx = "slam"
